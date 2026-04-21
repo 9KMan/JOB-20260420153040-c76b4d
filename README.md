@@ -47,10 +47,6 @@ This is **not** a build project — it is an advisory/consulting engagement focu
 - Code review sessions
 - Potential contract-to-hire for longer-term engagement
 
-## Rate
-
-**$60–90/hr** (hourly, flexible on contract type)
-
 ---
 
 *For questions: Open an issue on this repository or contact directly.*
